@@ -40,6 +40,24 @@ I specialize in **Next.js, React, TypeScript, Node.js & MongoDB**, with a strong
 
 <br/>
 
+<!-- ═══════════════════════════ INTRO VIDEO ═══════════════════════════ -->
+
+## 🎬 Watch My Intro
+
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=elbDeDtPbJs">
+  <img src="https://img.youtube.com/vi/elbDeDtPbJs/maxresdefault.jpg" alt="Abdelaziz Sleem — Platform Promo" width="80%"/>
+</a>
+
+<br/>
+
+<a href="https://www.youtube.com/watch?v=elbDeDtPbJs"><img src="https://img.shields.io/badge/▶%20Watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube"/></a>
+
+</div>
+
+<br/>
+
 <!-- ═══════════════════════════ STATS ═══════════════════════════ -->
 
 <div align="center">
@@ -305,7 +323,6 @@ Organize your belongings by place, search instantly and recall where everything 
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdelazizSleem01&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Activity Graph" width="100%"/>
-
 
 </div>
 
